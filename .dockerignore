@@ -1,0 +1,9 @@
+*
+!pom.xml
+!src
+!src/**
+!web
+!web/**
+web/dist/
+web/node_modules/
+web/.env*

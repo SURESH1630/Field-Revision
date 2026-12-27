@@ -1,0 +1,16 @@
+/target/
+/data/
+/field-revision.jar
+/web/dist/
+/web/node_modules/
+node_modules/
+*.tsbuildinfo
+*.log
+*.mv.db
+*.trace.db
+*.env
+.env.*
+.idea/
+.vscode/
+*.iml
+.DS_Store
